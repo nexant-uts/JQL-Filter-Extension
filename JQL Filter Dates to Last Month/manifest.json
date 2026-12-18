@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "JQL Filter Dates to Last Month",
+  "version": "1.0",
+  "description": "Replace JQL created dates to be those of the previous month.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "*://*.atlassian.net/*"
+    ],
+    "icons": {
+    "16": "icons/calendar-3.png",
+    "32": "icons/calendar-3.png",
+    "48": "icons/calendar-3.png",
+    "128": "icons/calendar-3.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/calendar-3.png",
+      "32": "icons/calendar-3.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
